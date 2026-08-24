@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Cara</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+    <section id="header">
+        <a href="index.html"><img src="./logo.png" class="logo"></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fa fa-shopping-bag"></i></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="page-hero">
+        <h1>Shop</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Shop</p>
+    </section>
+
+    <section id="product1" class="section-p1">
+        <div class="filter-bar">
+            <div class="filter-tags">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="tshirts">T-Shirts</button>
+                <button class="filter-btn" data-category="footwear">Footwear</button>
+                <button class="filter-btn" data-category="bags">Bags</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+            </div>
+            <select class="sort-select">
+                <option value="default">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+            </select>
+        </div>
+        <p class="results-count">Showing 16 products</p>
+
+        <div class="pro-container" id="shop-grid">
+            <div class="pro" data-category="tshirts" data-price="78">
+                <img src="./products/f1.jpg" alt="">
+                <div class="descrption">
+                    <span>adidas</span>
+                    <h5>Cartoon Astronaut T-Shirt</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="footwear" data-price="120">
+                <img src="./products/f2.jpg" alt="">
+                <div class="descrption">
+                    <span>nike</span>
+                    <h5>Air Max Running Shoes</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$120</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="bags" data-price="65">
+                <img src="./products/f3.jpg" alt="">
+                <div class="descrption">
+                    <span>herschel</span>
+                    <h5>Canvas Weekender Bag</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$65</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="accessories" data-price="24">
+                <img src="./products/f4.jpg" alt="">
+                <div class="descrption">
+                    <span>ray-ban</span>
+                    <h5>Classic Aviator Sunglasses</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$24</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="tshirts" data-price="45">
+                <img src="./products/f5.jpg" alt="">
+                <div class="descrption">
+                    <span>puma</span>
+                    <h5>Striped Crewneck Tee</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$45</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="footwear" data-price="95">
+                <img src="./products/f6.jpg" alt="">
+                <div class="descrption">
+                    <span>vans</span>
+                    <h5>Old Skool Sneakers</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$95</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="accessories" data-price="18">
+                <img src="./products/f7.jpg" alt="">
+                <div class="descrption">
+                    <span>fossil</span>
+                    <h5>Leather Strap Watch</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$150</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="bags" data-price="55">
+                <img src="./products/f8.jpg" alt="">
+                <div class="descrption">
+                    <span>jansport</span>
+                    <h5>Everyday Backpack</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$55</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="tshirts" data-price="38">
+                <img src="./products/n1.jpg" alt="">
+                <div class="descrption">
+                    <span>adidas</span>
+                    <h5>Graphic Print Tee</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$38</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="footwear" data-price="88">
+                <img src="./products/n2.jpg" alt="">
+                <div class="descrption">
+                    <span>converse</span>
+                    <h5>Chuck Taylor High Tops</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$88</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="accessories" data-price="12">
+                <img src="./products/n3.jpg" alt="">
+                <div class="descrption">
+                    <span>cara</span>
+                    <h5>Woven Beanie</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$12</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="bags" data-price="42">
+                <img src="./products/n4.jpg" alt="">
+                <div class="descrption">
+                    <span>fjallraven</span>
+                    <h5>Kanken Mini Bag</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$42</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="tshirts" data-price="52">
+                <img src="./products/n5.jpg" alt="">
+                <div class="descrption">
+                    <span>puma</span>
+                    <h5>Oversized Cotton Tee</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$52</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="accessories" data-price="30">
+                <img src="./products/n6.jpg" alt="">
+                <div class="descrption">
+                    <span>cara</span>
+                    <h5>Canvas Belt</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$30</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="footwear" data-price="110">
+                <img src="./products/n7.jpg" alt="">
+                <div class="descrption">
+                    <span>new balance</span>
+                    <h5>574 Retro Sneakers</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$110</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="bags" data-price="70">
+                <img src="./products/n8.jpg" alt="">
+                <div class="descrption">
+                    <span>herschel</span>
+                    <h5>Laptop Tote Bag</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$70</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+        </div>
+
+        <div class="pagination">
+            <button disabled>&laquo;</button>
+            <button class="active">1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>&raquo;</button>
+        </div>
+    </section>
+
+    <section id="new-letter" class="section-p1 section-m1">
+        <div class="newtext">
+            <h4>Sign up For Newletters</h4>
+            <p>Get Email updates about our latest shop and <span>special offers.</span></p>
+        </div>
+        <div class="form">
+            <input type="email" placeholder="Your Email">
+            <button class="normal">Sign up</button>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="./logo.png" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong>Mohali, Chandigarh</p>
+            <p><strong>Phone:</strong>+01 2222 365</p>
+            <p><strong>Hours:</strong>10:00 - 18:00, Mon-Sat</p>
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="about.html">About us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policies</a>
+            <a href="#">Terms & Condition</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="cart.html">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+        </div>
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="./pay/app.jpg" alt="">
+                <img src="./pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="./pay/pay.png" alt="">
+        </div>
+
+        <div class="copyright">
+            <p>&copy;2025, Cara All Right Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="pages.js"></script>
+</body>
+</html>

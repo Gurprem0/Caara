@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - Cara</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+    <section id="header">
+        <a href="index.html"><img src="./logo.png" class="logo"></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html" class="active"><i class="fa fa-shopping-bag"></i></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="page-hero">
+        <h1>Your Cart</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Cart</p>
+    </section>
+
+    <section id="cart-page-content">
+        <div class="cart-page-wrap">
+            <div class="cart-table-wrap">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Subtotal</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-table-body"></tbody>
+                </table>
+                <a href="shop.html" class="continue-shopping"><i class="fa fa-arrow-left"></i> Continue Shopping</a>
+            </div>
+
+            <div class="cart-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-row"><span>Subtotal</span><span id="summary-subtotal">$0.00</span></div>
+                <div class="summary-row"><span>Shipping</span><span id="summary-shipping">$0.00</span></div>
+                <div class="promo-row">
+                    <input type="text" id="promo-input" placeholder="Promo code">
+                    <button id="promo-apply">Apply</button>
+                </div>
+                <div class="summary-row total"><span>Total</span><span id="summary-total">$0.00</span></div>
+                <button class="checkout-btn" id="cart-page-checkout">Proceed to Checkout</button>
+            </div>
+        </div>
+
+        <div id="cart-empty-state" class="empty-state" style="display:none;">
+            <i class="fa fa-shopping-cart"></i>
+            <h3>Your cart is empty</h3>
+            <p>Looks like you haven't added anything yet. Let's fix that.</p>
+            <a href="shop.html" class="normal">Start Shopping</a>
+        </div>
+    </section>
+
+    <section id="product1" class="section-p1">
+        <h2>You May Also Like</h2>
+        <p>Handpicked for you</p>
+        <div class="pro-container">
+            <div class="pro" data-category="tshirts" data-price="78">
+                <img src="./products/f1.jpg" alt="">
+                <div class="descrption">
+                    <span>adidas</span>
+                    <h5>Cartoon Astronaut T-Shirt</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$78</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="footwear" data-price="120">
+                <img src="./products/f2.jpg" alt="">
+                <div class="descrption">
+                    <span>nike</span>
+                    <h5>Air Max Running Shoes</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$120</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="bags" data-price="65">
+                <img src="./products/f3.jpg" alt="">
+                <div class="descrption">
+                    <span>herschel</span>
+                    <h5>Canvas Weekender Bag</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$65</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro" data-category="accessories" data-price="24">
+                <img src="./products/f4.jpg" alt="">
+                <div class="descrption">
+                    <span>ray-ban</span>
+                    <h5>Classic Aviator Sunglasses</h5>
+                    <div class="star"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h4>$24</h4>
+                </div>
+                <a href="#"><i class="fa fa-shopping-cart cart"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="new-letter" class="section-p1 section-m1">
+        <div class="newtext">
+            <h4>Sign up For Newletters</h4>
+            <p>Get Email updates about our latest shop and <span>special offers.</span></p>
+        </div>
+        <div class="form">
+            <input type="email" placeholder="Your Email">
+            <button class="normal">Sign up</button>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="./logo.png" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong>Mohali, Chandigarh</p>
+            <p><strong>Phone:</strong>+01 2222 365</p>
+            <p><strong>Hours:</strong>10:00 - 18:00, Mon-Sat</p>
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="about.html">About us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policies</a>
+            <a href="#">Terms & Condition</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="cart.html">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+        </div>
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="./pay/app.jpg" alt="">
+                <img src="./pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="./pay/pay.png" alt="">
+        </div>
+
+        <div class="copyright">
+            <p>&copy;2025, Cara All Right Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="pages.js"></script>
+</body>
+</html>
